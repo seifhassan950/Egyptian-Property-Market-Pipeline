@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+*.pyc
+data/raw/*.csv
+data/raw/*.json
+data/processed/*.csv
+airflow_home/
